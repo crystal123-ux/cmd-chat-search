@@ -1,0 +1,51 @@
+[
+  {
+    "title": "赵丽颖和红果的纠纷目前进展",
+    "aliases": ["赵丽颖起诉红果短剧最新消息", "红果和赵丽颖纠纷到哪一步了"],
+    "anchors": ["赵丽颖", "红果"],
+    "category": "news",
+    "query": "\"趙麗穎\" \"紅果\"",
+    "term_aliases": {"赵丽颖": ["趙麗穎"], "红果": ["紅果"]},
+    "status": "报道线索",
+    "note": "2026 年 12 月 1 日的《娛樂星聞》在新闻索引中的标题提到赵丽颖因 AI 换脸争议提告、涉及红果短剧。已核对索引标题，尚未核实报道正文和法院进展。",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5ib2w2OU5Zd3RjSUI2SzhKQy1LSUNSQllUODVvMVd3VlI0bHRzNkZfeHdNd05rQVRoQTJIWDV0V1hueWdBWlpYWDV3?oc=5"
+  },
+  {
+    "title": "黄仁勋世界巡演 AI 视频链接",
+    "aliases": ["黄仁勋世界巡演 AI MV大赛", "黄仁勋AI演唱会视频", "黄仁勋迈克尔杰克逊视频链接"],
+    "anchors": ["黄仁勋"],
+    "category": "videos",
+    "required_terms": ["黄仁勋", "世界巡演", "AI"],
+    "status": "已定位索引",
+    "note": "B站《⚡黄仁勋 世界巡演⚡【AI MV大赛】》，Bing 视频卡片显示发布者为王与也行。已核对搜索索引和作品链接，B站正文未能直接读取。",
+    "url": "https://www.bilibili.com/video/BV1VRHr6AEZ6/"
+  },
+  {
+    "title": "黄仁勋模仿迈克尔杰克逊全球巡演 巫玉来",
+    "aliases": ["巫玉来来发的黄仁勋巡演视频"],
+    "anchors": ["黄仁勋", "巫玉来"],
+    "status": "已人工定位",
+    "note": "B站《黄仁勋模仿迈克尔杰克逊全球巡演 巫玉来》，发布者显示为巫玉来来。",
+    "url": "https://www.bilibili.com/video/BV1egp16kExs/"
+  },
+  {
+    "title": "奶蛙捧腹大笑真人cos",
+    "aliases": ["奶蛙捧腹大笑真人版", "奶蛙大笑cos视频"],
+    "anchors": ["奶蛙", "笑"],
+    "category": "videos",
+    "query": "奶蛙 捧腹大笑 真人 COS",
+    "required_terms": ["奶蛙", "捧腹大笑", "真人"],
+    "term_aliases": {"捧腹大笑": ["大笑"], "真人": ["cos", "人偶"]},
+    "status": "待核实",
+    "note": "暂无可核实的真人 COS 作品链接。可用奶蛙、大笑、真人 COS 在视频分区查找。"
+  },
+  {
+    "title": "奶娃闪身步gif图片链接",
+    "aliases": ["奶娃闪身步动图", "闪身步奶娃表情包", "哪里能找到奶娃的闪身步GIF"],
+    "anchors": ["奶娃", "闪身步"],
+    "category": "gif",
+    "query": "奶娃 闪身步",
+    "status": "待核实",
+    "note": "暂无可核实的 GIF 原图或来源页。先查 GIF 分区，原视频也可作为追查动图的线索。"
+  }
+]
